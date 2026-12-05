@@ -1,22 +1,18 @@
 class Solution {
-    public void rev(char[] ch, int i, int j) {
-        while (i < j) {
-            char temp = ch[i];
-            ch[i] = ch[j];
-            ch[j] = temp;
-            i++;
-            j--;
-        }
-    }
     public String reversePrefix(String word, char ch) {
         int n = word.length();
-        char[] arr = word.toCharArray();
+        Stack<Character> st = new Stack<>();
+        int pos = 0;
         for (int i = 0; i < n; i++) {
-            if(ch == arr[i]) {
-                rev(arr, 0, i);
+            if(word.charAt(i) == ch){
+                pos = i;
                 break;
             }
         }
-        return new String(arr);
+        if(pos == 0) return word;
+        for(int i = 0; i <= pos; i++) st.push(word.charAt(i));
+        String ans = "";
+        while(!st.isEmpty()) ans += st.pop();
+        return ans + word.substring(pos+1);
     }
 }
