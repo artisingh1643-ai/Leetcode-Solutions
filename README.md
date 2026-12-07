@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0169-majority-element) |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0189-rotate-array) |
@@ -256,4 +258,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0933-number-of-recent-calls) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
