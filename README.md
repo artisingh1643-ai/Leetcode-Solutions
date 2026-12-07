@@ -9,6 +9,7 @@
 | [0035-search-insert-position](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0189-rotate-array) |
@@ -31,6 +32,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0415-add-strings](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
@@ -262,4 +264,5 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/artisingh1643-ai/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
